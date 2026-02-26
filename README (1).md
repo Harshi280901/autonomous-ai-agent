@@ -1,4 +1,4 @@
-# 🤖 Autonomous AI Agent — Tool Use, Memory & Multi-Step Reasoning
+# Autonomous AI Agent — Tool Use, Memory & Multi-Step Reasoning
 
 > **Author:** Sri Harshini Vemula | Software Engineer @ Palantir  
 > **Stack:** LangChain · OpenAI GPT-4 · SerpAPI · Python REPL · Sliding Window Memory
@@ -7,7 +7,7 @@ A production-pattern autonomous agent implementing the ReAct loop (Reason + Act)
 
 ---
 
-## 🧠 Agentic Loop
+## Agentic Loop
 
 ```
 User Task
@@ -32,7 +32,7 @@ User Task
 
 ---
 
-## 🛠️ Tools Available
+## Tools Available
 
 | Tool | Purpose |
 |---|---|
@@ -44,7 +44,7 @@ User Task
 
 ---
 
-## ✨ Features
+## Features
 
 - **Multi-step reasoning** — Chains tool calls to solve complex tasks
 - **Sliding window memory** — Retains last 10 exchanges, prevents context overflow
@@ -54,7 +54,7 @@ User Task
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ```bash
 # 1. Clone & install
@@ -75,7 +75,7 @@ python agent.py --demo
 
 ---
 
-## 💡 Example Tasks
+## Example Tasks
 
 ```
 Task: "Research the latest LLM benchmarks and summarize the top 3 models."
@@ -90,7 +90,7 @@ Task: "Write and test a Python function that finds prime numbers up to N."
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 ```
 langchain>=0.1.0
@@ -103,7 +103,7 @@ pydantic>=2.0
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 autonomous-ai-agent/
@@ -118,7 +118,7 @@ autonomous-ai-agent/
 
 ---
 
-## 🔧 Extending the Agent
+## Extending the Agent
 
 Add a custom tool in under 10 lines:
 
